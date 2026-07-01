@@ -4,19 +4,30 @@ This is a very small Python project for practicing Git.
 
 ## Files
 
-- `calculator.py`: contains a simple `add(a, b)` function.
-- `test_calculator.py`: contains a test that checks whether `add(a, b)` works.
+- `calculator.py`: contains simple `add(a, b)` and `subtract(a, b)` functions.
+- `test_calculator.py`: contains tests that check whether the calculator functions work.
 
-## How to Run the Test
+## Usage Example
+
+You can import the functions and call them from Python:
+
+```python
+from calculator import add, subtract
+
+print(add(2, 3))       # 5
+print(subtract(7, 4))  # 3
+```
+
+## How to Run the Tests
 
 If `pytest` is installed, run:
 
 ```bash
-pytest
+python -m pytest
 ```
 
 Expected result:
 
 ```text
-1 passed
+2 passed
 ```
