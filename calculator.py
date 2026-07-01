@@ -9,3 +9,9 @@ def add(a, b):
     """
     # The + operator adds numbers together in Python.
     return a + b
+
+
+def subtract(a, b):
+    """Return the result of subtracting b from a."""
+    # The - operator subtracts the second number from the first number.
+    return a - b
